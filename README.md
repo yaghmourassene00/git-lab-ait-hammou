@@ -1,18 +1,39 @@
-# git-lab-ait-hammou
+Лабораторный проект по Git и GitHub
 
-Учебный репозиторий по информатике и программированию.
+Автор
 
-Автор: Айт Хамму Ягмурассене, группа ФМ-12-26.
+АЙТ ХАММУ ЯГМУРАССЕНЕ
 
-## Ссылки
-- Репозиторий: https://github.com/yaghmourassene00/git-lab-ait-hammou
-- GitHub Pages: https://yaghmourassene00.github.io/git-lab-ait-hammou/
+Группа: ФМ-12-26
 
-## Структура
-- informatics/labs/src/Presentation.md — работы по информатике
-- programming/lab1/main.py — лабораторная 1 по программированию
-- certificates/ — сертификаты курсов
-- docs/index.html — страница GitHub Pages
+Цель проекта
 
-## Пройденные курсы
-- Сертификаты будут добавлены после завершения курсов.
+Выполнение практических работ по информатике и программированию, а также изучение системы контроля версий Git и платформы GitHub.
+
+Структура проекта
+
+informatics/ — лабораторные работы по информатике.
+
+programming/ — лабораторные работы по программированию на Python.
+
+certificates/ — сертификаты и скриншоты завершённых курсов.
+
+docs/ — файлы опубликованного веб-сайта GitHub Pages.
+
+Используемые технологии
+
+Git
+
+GitHub
+
+Python 3
+
+HTML
+
+Markdown
+
+Visual Studio Code
+
+GitHub Pages
+
+Открыть опубликованный сайт
