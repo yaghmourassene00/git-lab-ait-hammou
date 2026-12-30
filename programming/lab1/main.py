@@ -1,30 +1,36 @@
 """
-Laboratoire 1 - Programmation
-Auteur : Ait Hammou Yaghmourassene
-Groupe : ФМ-12-26
+Programming Lab 1
+Author: Ait Hammou Yaghmourassene
+Group: ФМ-12-26
 
-Programme de démonstration : calculatrice simple et manipulation de chaînes.
+A simple program demonstrating arithmetic operations
+and string manipulation.
 """
 
 def addition(a, b):
     return a + b
 
+
 def multiplication(a, b):
     return a * b
 
-def salutation(nom):
-    return f"Bonjour, {nom} ! Bienvenue dans le laboratoire Git."
+
+def greeting(name):
+    return f"Hello, {name}! Welcome to Programming Lab 1."
+
 
 def main():
-    print("=== Laboratoire 1 : Programmation ===")
-    nom = input("Entrez votre nom : ")
-    print(salutation(nom))
+    print("=== Programming Lab 1 ===")
 
-    a = float(input("Entrez le premier nombre : "))
-    b = float(input("Entrez le deuxième nombre : "))
+    name = input("Enter your name: ")
+    print(greeting(name))
 
-    print(f"Addition : {a} + {b} = {addition(a, b)}")
-    print(f"Multiplication : {a} * {b} = {multiplication(a, b)}")
+    a = float(input("Enter the first number: "))
+    b = float(input("Enter the second number: "))
+
+    print(f"Addition: {a} + {b} = {addition(a, b)}")
+    print(f"Multiplication: {a} * {b} = {multiplication(a, b)}")
+
 
 if __name__ == "__main__":
     main()
