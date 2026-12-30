@@ -1,19 +1,18 @@
-Programming Lab 2 — Variant 16
+# Лабораторная работа 2
 
-Objective
+**Цель:** изучение словарей (dict) в Python, работы с ключами, значениями и поиском по словарю.
 
-To practice working with Python dictionaries, keys, values and dictionary methods.
+**Что реализовано:**
+- Создан словарь из семи компаний и их числовых значений
+- Вывод списка всех ключей словаря
+- Вывод всех пар «компания — значение»
+- Поиск компании по названию, введённому пользователем (Found / Not found)
+- Построение обратного словаря, где значениям соответствуют списки компаний
 
-Exercise
+**Как запустить:** `python main.py`
 
-LAB13 — Variant 16
-
-Creates a dictionary containing seven companies and their values. Displays all dictionary keys and each company with its value. Searches for a company entered by the user and displays whether it was found. Creates a reversed dictionary in which the original values become keys and company names are stored in lists.
-
-Programming Language
-
-Python 3
-
-How to Run
-
-Open lab13_variant16.py and run it using Python 3. Enter a company name when prompted in the terminal.
+**Как проверить:**
+1. В консоли появится список компаний и все пары ключ-значение
+2. Введите название компании (например, `Alpha`) → выведется `Found`
+3. Введите несуществующую компанию → выведется `Not found`
+4. В конце выведется обратный словарь

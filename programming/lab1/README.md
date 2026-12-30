@@ -1,31 +1,17 @@
-Programming Lab 1 — Variant 16
+# Лабораторная работа 1
 
-Objective
+**Цель:** изучение базовых конструкций Python: ввод/вывод, арифметические операции, строки, списки, циклы и двумерные массивы.
 
-To practice Python programming, arrays, loops, mathematical calculations and two-dimensional arrays.
+**Что реализовано:**
+- `main.py` — базовый калькулятор (сложение, умножение) и приветствие пользователя
+- `lab10_variant16.py` — работа со списком: обратный порядок, максимальная серия одинаковых элементов, чётные элементы, замена серий длиной > L
+- `lab11_variant16.py` — вычисление массива Y по формуле `(A*X + B) / (C*Z + D)`
+- `lab12_variant16.py` — обработка матрицы 3×10: подсчёт строк, сумма которых попадает в диапазон (limit1, limit2]
 
-Exercises
+**Как запустить:** `python <имя_файла>.py`
 
-LAB10 — Variant 16
-
-Processes an integer array. Displays every second element in reverse order, finds the longest sequence of consecutive equal elements, counts even numbers and replaces groups longer than a specified limit with zero.
-
-LAB11 — Variant 16
-
-Reads two arrays, X and Z, and calculates the values of Y using the formula:
-
-"Y[i] = (A * X[i] + B) / (C * Z[i] + D)"
-
-The results are displayed with four decimal places.
-
-LAB12 — Variant 16
-
-Creates a matrix with 3 rows and 10 columns. Calculates the sum of each row and displays the rows whose sums are greater than "limit1" and less than or equal to "limit2".
-
-Programming Language
-
-Python 3
-
-How to Run
-
-Open the required Python file and run it using Python 3. Enter the requested input values in the terminal.
+**Как проверить:**
+- `main.py` → запросит имя и два числа, выведет приветствие и результаты операций
+- `lab10_variant16.py` → запросит N и элементы списка, выведет результаты обработки
+- `lab11_variant16.py` → запросит n, массивы X, Z и коэффициенты A, B, C, D, выведет Y
+- `lab12_variant16.py` → запросит матрицу 3×10 и границы limit1/limit2, выведет подходящие строки и количество
